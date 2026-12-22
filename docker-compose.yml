@@ -1,0 +1,24 @@
+services:
+  kp-voice-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: kp_voice_bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      TZ: Asia/Qostanay
+      DB_PATH: /app/data/kp_voice.sqlite
+      PDF_FONT_PATH: /app/assets/fonts/DejaVuSans.ttf
+      TEMP_AUDIO_DIR: /tmp/kp-voice
+      TEMP_PDF_DIR: /tmp/kp-pdf
+    volumes:
+      - ./data:/app/data
+      - ./backups:/app/backups
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

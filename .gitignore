@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+tmp/
+/tmp/
+data/*.sqlite
+data/*.sqlite-*
+*.sqlite
+*.sqlite-*
+backups/*.sqlite*
+backups/*.gz
+*.pdf
+logs/

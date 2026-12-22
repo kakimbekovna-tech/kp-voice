@@ -1,0 +1,92 @@
+[
+  {
+    "code": "consulting_hour",
+    "title": "Консультация / час",
+    "category": "service",
+    "unit": "час",
+    "base_price_kzt": 25000,
+    "default_markup_pct": 0,
+    "aliases": ["консультация", "консалтинг", "час консультации", "совет"]
+  },
+  {
+    "code": "project_management",
+    "title": "Проектное управление",
+    "category": "service",
+    "unit": "мес",
+    "base_price_kzt": 350000,
+    "default_markup_pct": 0,
+    "aliases": ["управление проектом", "pm", "проект-менеджмент", "ведение проекта"]
+  },
+  {
+    "code": "procurement",
+    "title": "Закупка / сопровождение закупки",
+    "category": "buyer_fee",
+    "unit": "лот",
+    "base_price_kzt": 150000,
+    "default_markup_pct": 15,
+    "aliases": ["закупка", "байер", "сопровождение закупки", "закуп"]
+  },
+  {
+    "code": "commission_pct_base",
+    "title": "Комиссия за посредничество (фикс. база)",
+    "category": "buyer_fee",
+    "unit": "шт",
+    "base_price_kzt": 50000,
+    "default_markup_pct": 0,
+    "aliases": ["комиссия", "посредничество", "агентская комиссия"]
+  },
+  {
+    "code": "delivery_local",
+    "title": "Доставка по городу",
+    "category": "service",
+    "unit": "рейс",
+    "base_price_kzt": 15000,
+    "default_markup_pct": 0,
+    "aliases": ["доставка", "логистика", "перевозка"]
+  },
+  {
+    "code": "installation",
+    "title": "Монтаж / установка",
+    "category": "service",
+    "unit": "шт",
+    "base_price_kzt": 40000,
+    "default_markup_pct": 0,
+    "aliases": ["монтаж", "установка", "сборка", "инсталляция", "под ключ"]
+  },
+  {
+    "code": "design",
+    "title": "Дизайн / макет",
+    "category": "service",
+    "unit": "шт",
+    "base_price_kzt": 80000,
+    "default_markup_pct": 0,
+    "aliases": ["дизайн", "макет", "креатив", "брендинг"]
+  },
+  {
+    "code": "development_day",
+    "title": "Разработка (человеко-день)",
+    "category": "service",
+    "unit": "день",
+    "base_price_kzt": 120000,
+    "default_markup_pct": 0,
+    "aliases": ["разработка", "программирование", "dev", "человеко-день", "челдень"]
+  },
+  {
+    "code": "audit",
+    "title": "Аудит / диагностика",
+    "category": "service",
+    "unit": "шт",
+    "base_price_kzt": 200000,
+    "default_markup_pct": 0,
+    "aliases": ["аудит", "диагностика", "проверка", "анализ"]
+  },
+  {
+    "code": "training",
+    "title": "Обучение / тренинг",
+    "category": "service",
+    "unit": "час",
+    "base_price_kzt": 35000,
+    "default_markup_pct": 0,
+    "aliases": ["обучение", "тренинг", "воркшоп", "семинар"]
+  }
+]

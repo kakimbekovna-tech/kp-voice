@@ -1,0 +1,11 @@
+# Скопируйте на VPS: /etc/logrotate.d/kp-voice-bot
+# (если пишете файловые логи в ./logs)
+/opt/kp-voice-bot/logs/*.log {
+    daily
+    rotate 7
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+}

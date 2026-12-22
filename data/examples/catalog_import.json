@@ -1,0 +1,32 @@
+{
+  "mode": "upsert",
+  "items": [
+    {
+      "key": "consult_hr",
+      "title": "Консультация специалиста",
+      "basePriceKzt": 25000,
+      "markupPct": 0,
+      "unit": "час",
+      "aliases": ["консультация", "созвон", "разбор"],
+      "isActive": true
+    },
+    {
+      "key": "buyer_sourcing",
+      "title": "Закупка и логистика позиции",
+      "basePriceKzt": 100000,
+      "markupPct": 30,
+      "unit": "шт.",
+      "aliases": ["закупка", "выкуп", "байер"],
+      "isActive": true
+    },
+    {
+      "key": "montazh_standart",
+      "title": "Монтаж оборудования",
+      "basePriceKzt": 45000,
+      "markupPct": 10,
+      "unit": "усл.",
+      "aliases": ["монтаж", "установка", "подключение"],
+      "isActive": true
+    }
+  ]
+}
